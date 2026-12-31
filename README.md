@@ -4,7 +4,7 @@
 
 A Christmas tree written with **"Merry Christmas"** in 26 languages. Every branch is one long sentence, bent along the branch, and every twig is a shorter sentence growing out of it. The tree writes itself from the bottom up with a glowing pen, then the star comes on, hundreds of lights pop on and twinkle, gifts drop under the tree and snow falls. The camera keeps circling the tree.
 
-Made by **[@arpita_techai](https://instagram.com/arpita_techai)**.
+Made with code by **[@aliparas122](https://instagram.com/aliparas122)**.
 
 ## Run it
 You need **Node.js** (https://nodejs.org).
@@ -26,11 +26,6 @@ No Node.js? In VS Code, install the **Live Server** extension, right-click `inde
 - Light colours: edit the `COLOURS` list. More lights: raise `NB`.
 - Put a name or a message in `WORDS` and the whole tree is written with it.
 
----
-
-Want one made with their name written into the tree? Custom reels on request: DM [@arpita_techai](https://instagram.com/arpita_techai) or use the collab email in my bio.
-
-<!-- upgrade by @aliparas122 -->
 ## What this version adds
 
 Upgraded with code by **@aliparas122**: tap a bauble to read a wish, gifts that open, snow you can stir, and lights that write a name at the end.
